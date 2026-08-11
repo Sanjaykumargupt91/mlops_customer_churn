@@ -1,0 +1,5 @@
+[core]
+    remote = storage
+['remote "storage"']
+    url = s3://sanjaymlops2026demo/mlops_customer_churn
+    region = ap-south-1
