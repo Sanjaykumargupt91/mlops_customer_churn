@@ -1,0 +1,28 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+logs/
+*.log
+
+# MLflow local files
+mlruns/
+
+# Model files
+models/
+*.pkl
+*.joblib
+
+# Environment variables
+.env
+
+# OS files
+.DS_Store
+Thumbs.db

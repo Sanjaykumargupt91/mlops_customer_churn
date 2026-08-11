@@ -1,0 +1,6 @@
+outs:
+- md5: a0f2b5bc47aedc5ec3278ae0367bbdbe
+  size: 485
+  isexec: true
+  hash: md5
+  path: customers.csv
